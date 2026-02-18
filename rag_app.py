@@ -24,7 +24,7 @@ MAX_CHUNKS = 15000
 # ==========================================
 # LLM CONFIG
 # ==========================================
-LLM_API_KEY = os.getenv("DEEPSEEK_API_KEY", "sk-e2c2cf38d4504d24a4b877654a7d82cf")
+LLM_API_KEY = os.getenv("DEEPSEEK_API_KEY", "-------------Enter your token -----------------")
 LLM_BASE_URL = "https://api.deepseek.com"
 LLM_MODEL = "deepseek-chat"
 
@@ -288,3 +288,4 @@ if __name__ == "__main__":
         print("\n🤖 Answer:\n")
         print(answer)
         print("\n" + "-" * 60)
+
